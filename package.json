@@ -1,0 +1,11 @@
+{
+  "name": "mowgo",
+  "version": "1.0.0",
+  "description": "On-Demand Lawn Care Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "author": "Andrew",
+  "license": "MIT"
+}
